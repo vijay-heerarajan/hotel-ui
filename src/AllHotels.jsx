@@ -3,7 +3,9 @@ import useFetch from "./useFetch";
 
 const AllHotels = () => {
   const [successMessage, setSuccessMessage] = useState("");
-  const { data, loading, error } = useFetch("https://hotel-apis.vercel.app");
+  const { data, loading, error } = useFetch(
+    "https://hotel-apis.vercel.app/hotels"
+  );
 
   console.log(data);
 
